@@ -4,7 +4,7 @@ Check-in and gate agent at Zvartnots International Airport (Yerevan) since June 
 
 ## Projects
 
-Practice work in Excel with fictional data, made with an AI assistant as learning exercises.
+Practice work in Excel with fictional data, built as learning exercises.
 
 - [invoice-sync-check](https://github.com/armanhopar/invoice-sync-check): finds invoices that failed to sync from a field-service app to QuickBooks (missing, duplicated, tax dropped, wrong amount, name mismatch) and builds an AR aging report.
 - [payment-reconciliation](https://github.com/armanhopar/payment-reconciliation): matches card payments and bank deposits to invoices, separates processor fees, and explains the gap to the customer.
